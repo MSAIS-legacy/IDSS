@@ -35,7 +35,7 @@
         "Документов в выдаче": 9
       },
       {
-        "index": "IVF8_p4",
+        "index": "IVF4_p2",
         "ANN Recall@10": 1.0,
         "DocRecall": 1.0,
         "MRR": 1.0,
@@ -80,7 +80,7 @@
         "Документов в выдаче": 9
       },
       {
-        "index": "IVF8_p4",
+        "index": "IVF4_p2",
         "ANN Recall@10": 1.0,
         "DocRecall": 0.5,
         "MRR": 0.25,
@@ -125,7 +125,7 @@
         "Документов в выдаче": 7
       },
       {
-        "index": "IVF8_p4",
+        "index": "IVF4_p2",
         "ANN Recall@10": 1.0,
         "DocRecall": 0.0,
         "MRR": 0.0,
@@ -169,7 +169,7 @@
         "Документов в выдаче": 8
       },
       {
-        "index": "IVF8_p4",
+        "index": "IVF4_p2",
         "ANN Recall@10": 1.0,
         "DocRecall": 1.0,
         "MRR": 0.14285714285714285,

@@ -6,7 +6,7 @@
   "model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
   "chunk_strategy": "fixed",
   "selected_hnsw": "HNSW_ef12",
-  "selected_ivf": "IVF8_p4",
+  "selected_ivf": "IVF4_p2",
   "build_repeats": 3,
   "search_rounds": 11,
   "warmup_rounds": 2,
